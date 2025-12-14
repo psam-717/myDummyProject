@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# FastAPI / Uvicorn logs
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Testing / Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+.cache/
+coverage.xml
+htmlcov/
+
+# Type checking / linting caches
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# Build / Dist
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Env & secrets
+.env
+.env.*
+*.secret
+secrets.json
+
+# Node (if any frontends later)
+node_modules/
+
+# Docker
+*.pid
+
+# Local data
+*.sqlite3
+data/
+
+# VS Code workspace settings (optional to keep local)
+*.code-workspace
